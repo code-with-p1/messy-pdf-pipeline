@@ -1,0 +1,1 @@
+uv add langchain langchain-openai langchain-qdrant llama-cloud qdrant-client tenacity python-dotenv langfuse dotenv
